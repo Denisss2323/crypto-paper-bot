@@ -3,33 +3,34 @@
 **SIMULATION ONLY · No real funds · No exchange credentials**
 
 **Status:** Active (paper)
-**Last checked:** 2026-12-27 16:53 UTC
-**Last processed candle close:** Not yet — waiting for first full candle after activation
+**Last checked:** 2026-12-27 21:14 UTC
+**Last processed candle close:** 2026-12-27 21:00 UTC
 
 | Account | USD |
 |---|---:|
 | Starting capital | $10,000.00 |
-| Equity | **$10,000.00** |
-| Net P&L | $0.00 (0.00%) |
-| Cash balance | $10,000.00 |
-| Reserved margin | $0.00 |
-| Fees / estimated funding | $0.00 / $0.00 |
+| Equity | **$10,223.37** |
+| Net P&L | $223.37 (2.23%) |
+| Cash balance | $9,980.02 |
+| Reserved margin | $999.25 |
+| Fees / estimated funding | $12.49 / $7.49 |
 
-Closed trades: **0** · Win rate: **—** · Maximum drawdown: **0.00%**
+Closed trades: **0** · Win rate: **—** · Maximum drawdown: **0.74%**
 
 ## Open positions
 
 | Coin | Side | Entry | Mark | SL | TP | Lev | Unrlzd P&L |
 |---|---|---:|---:|---:|---:|---:|---:|
-| — | No open positions | — | — | — | — | — | — |
+| BTC | SHORT | $50,118.96 | $49,722.00 | $50,404.48 | $49,547.91 | 25× | $107.08 |
+| ETH | SHORT | $1,608.02 | $1,588.90 | $1,619.30 | $1,585.46 | 25× | $136.27 |
 
 ## Market signals (next bar model)
 
 | Market | Price | Regime | Signal | Z-score |
 |---|---:|---|---|---:|
-| BTC (PF_XBTUSD) | $49,888.00 | Mean reversion | WAIT | 0.67 |
-| ETH (PF_ETHUSD) | $1,595.00 | Mean reversion | WAIT | 0.45 |
-| SOL (PF_SOLUSD) | $60.64 | Mean reversion | WAIT | 0.84 |
+| BTC (PF_XBTUSD) | $49,722.00 | Mean reversion | LONG | -2.05 |
+| ETH (PF_ETHUSD) | $1,588.90 | Mean reversion | LONG | -2.00 |
+| SOL (PF_SOLUSD) | $60.42 | Mean reversion | WAIT | -1.68 |
 
 ## Recent closed trades
 
