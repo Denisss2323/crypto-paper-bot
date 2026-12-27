@@ -1,0 +1,15 @@
+{
+  "starting_balance": 10000,
+  "max_leverage": 25,
+  "risk_per_trade": 0.01,
+  "daily_loss_limit": 0.03,
+  "max_drawdown": 0.20,
+  "max_positions": 2,
+  "max_margin_fraction": 0.70,
+  "taker_fee": 0.0005,
+  "slippage": 0.0003,
+  "funding_cost_per_hour": 0.0001,
+  "maintenance_margin": 0.005,
+  "max_cost_to_stop": 0.35,
+  "enabled": true
+}

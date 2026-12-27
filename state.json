@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "starting_balance": 10000.0,
+  "cash": 10000.0,
+  "positions": {},
+  "closed": [],
+  "cursor": 1798389900,
+  "peak": 10000.0,
+  "max_dd": 0.0,
+  "day": null,
+  "daily_start": 10000.0,
+  "day_halt": false,
+  "halt": false,
+  "last_exit": {},
+  "equity_curve": [],
+  "signals": {
+    "BTC": {
+      "side": 0,
+      "regime": "Mean reversion",
+      "z": 0.6661893760144949,
+      "efficiency": 0.05992350191245219,
+      "atr": 196.6,
+      "distance": 294.9
+    },
+    "ETH": {
+      "side": 0,
+      "regime": "Mean reversion",
+      "z": 0.45091131948935564,
+      "efficiency": 0.05107526881720441,
+      "atr": 7.235000000000002,
+      "distance": 10.852500000000003
+    },
+    "SOL": {
+      "side": 0,
+      "regime": "Mean reversion",
+      "z": 0.8405768138910248,
+      "efficiency": 0.12110726643598574,
+      "atr": 0.2580000000000002,
+      "distance": 0.38700000000000023
+    }
+  },
+  "marks": {
+    "BTC": 49888.0,
+    "ETH": 1595.0,
+    "SOL": 60.64
+  },
+  "fees": 0.0,
+  "funding": 0.0,
+  "trades": 0,
+  "wins": 0,
+  "gross_wins": 0.0,
+  "gross_losses": 0.0
+}

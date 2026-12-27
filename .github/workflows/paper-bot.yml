@@ -1,0 +1,50 @@
+name: Crypto Paper Lab
+on:
+  workflow_dispatch:
+    inputs:
+      backtest:
+        description: Refresh historical reference and holdout test
+        type: boolean
+        default: true
+  schedule:
+    - cron: '3,18,33,48 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: crypto-paper-lab
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout default branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Run unit tests
+        run: python3 -m unittest -v
+      - name: Update paper account
+        id: bot
+        env:
+          REFRESH_BACKTEST: ${{ inputs.backtest }}
+        run: |
+          if [ "$REFRESH_BACKTEST" = "true" ]; then
+            python3 bot.py --backtest
+          else
+            python3 bot.py
+          fi
+      - name: Publish account snapshot
+        if: always() && (steps.bot.outcome == 'success' || steps.bot.outcome == 'failure')
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add DASHBOARD.md
+          for file in state.json backtest.json; do
+            if [ -f "$file" ]; then git add "$file"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m "Update simulated crypto account [skip ci]"
+            git push origin HEAD:main
+          fi
+          cat DASHBOARD.md >> "$GITHUB_STEP_SUMMARY"
