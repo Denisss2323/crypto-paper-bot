@@ -3,7 +3,7 @@
 **SIMULATION ONLY · No real funds · No exchange credentials**
 
 **Status:** Active (paper)
-**Last checked:** 2026-12-27 16:51 UTC
+**Last checked:** 2026-12-27 16:53 UTC
 **Last processed candle close:** Not yet — waiting for first full candle after activation
 
 | Account | USD |
