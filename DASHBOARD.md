@@ -3,38 +3,40 @@
 **SIMULATION ONLY · No real funds · No exchange credentials**
 
 **Status:** Active (paper)
-**Last checked:** 2026-12-28 08:06 UTC
-**Last processed candle close:** 2026-12-28 08:00 UTC
+**Last checked:** 2026-12-28 18:59 UTC
+**Last processed candle close:** 2026-12-28 18:45 UTC
 
 | Account | USD |
 |---|---:|
 | Starting capital | $10,000.00 |
-| Equity | **$10,390.44** |
-| Net P&L | $390.44 (3.90%) |
-| Cash balance | $10,437.50 |
-| Reserved margin | $379.12 |
-| Fees / estimated funding | $93.05 / $22.74 |
+| Equity | **$10,418.77** |
+| Net P&L | $418.77 (4.19%) |
+| Cash balance | $10,319.46 |
+| Reserved margin | $1,025.22 |
+| Fees / estimated funding | $110.65 / $31.99 |
 
-Closed trades: **8** · Win rate: **62.50%** · Maximum drawdown: **3.68%**
+Closed trades: **9** · Win rate: **55.56%** · Maximum drawdown: **3.68%**
 
 ## Open positions
 
 | Coin | Side | Entry | Mark | SL | TP | Lev | Unrlzd P&L |
 |---|---|---:|---:|---:|---:|---:|---:|
-| ETH | SHORT | $1,521.84 | $1,529.40 | $1,536.02 | $1,493.48 | 25× | $-47.06 |
+| BTC | SHORT | $48,762.37 | $48,488.00 | $49,077.14 | $48,132.82 | 25× | $71.34 |
+| ETH | SHORT | $1,545.04 | $1,541.70 | $1,554.73 | $1,525.64 | 25× | $27.97 |
 
 ## Market signals (next bar model)
 
 | Market | Price | Regime | Signal | Z-score |
 |---|---:|---|---|---:|
-| BTC (PF_XBTUSD) | $47,950.00 | Momentum | WAIT | -1.45 |
-| ETH (PF_ETHUSD) | $1,529.40 | Momentum | WAIT | -1.87 |
-| SOL (PF_SOLUSD) | $58.45 | Momentum | WAIT | -1.44 |
+| BTC (PF_XBTUSD) | $48,488.00 | Mean reversion | WAIT | -0.29 |
+| ETH (PF_ETHUSD) | $1,541.70 | Mean reversion | WAIT | 0.24 |
+| SOL (PF_SOLUSD) | $59.05 | Mean reversion | WAIT | 0.45 |
 
 ## Recent closed trades
 
 | Closed (UTC) | Coin | Side | Strategy | Net P&L | Exit |
 |---|---|---|---|---:|---|
+| 2026-12-28 09:00 UTC | ETH | SHORT | Momentum | $-101.90 | Stop |
 | 2026-12-28 07:30 UTC | SOL | SHORT | Momentum | $150.04 | Target |
 | 2026-12-28 07:15 UTC | BTC | SHORT | Momentum | $156.23 | Target |
 | 2026-12-28 06:45 UTC | ETH | SHORT | Momentum | $156.28 | Target |
