@@ -3,38 +3,41 @@
 **SIMULATION ONLY · No real funds · No exchange credentials**
 
 **Status:** Active (paper)
-**Last checked:** 2026-12-31 03:53 UTC
-**Last processed candle close:** 2026-12-31 03:45 UTC
+**Last checked:** 2026-12-31 11:55 UTC
+**Last processed candle close:** 2026-12-31 11:45 UTC
 
 | Account | USD |
 |---|---:|
 | Starting capital | $10,000.00 |
-| Equity | **$9,729.26** |
-| Net P&L | $-270.74 (-2.71%) |
-| Cash balance | $9,737.94 |
-| Reserved margin | $271.26 |
-| Fees / estimated funding | $259.05 / $78.48 |
+| Equity | **$9,527.63** |
+| Net P&L | $-472.37 (-4.72%) |
+| Cash balance | $9,446.65 |
+| Reserved margin | $504.12 |
+| Fees / estimated funding | $290.97 / $88.01 |
 
-Closed trades: **23** · Win rate: **34.78%** · Maximum drawdown: **10.78%**
+Closed trades: **26** · Win rate: **30.77%** · Maximum drawdown: **10.78%**
 
 ## Open positions
 
 | Coin | Side | Entry | Mark | SL | TP | Lev | Unrlzd P&L |
 |---|---|---:|---:|---:|---:|---:|---:|
-| SOL | LONG | $61.26 | $61.18 | $60.48 | $62.81 | 25× | $-8.68 |
+| BTC | LONG | $50,704.21 | $51,030.00 | $50,409.98 | $51,292.66 | 25× | $80.98 |
 
 ## Market signals (next bar model)
 
 | Market | Price | Regime | Signal | Z-score |
 |---|---:|---|---|---:|
-| BTC (PF_XBTUSD) | $50,994.00 | Momentum | WAIT | 0.71 |
-| ETH (PF_ETHUSD) | $1,642.00 | Momentum | WAIT | 0.74 |
-| SOL (PF_SOLUSD) | $61.18 | Momentum | WAIT | 0.47 |
+| BTC (PF_XBTUSD) | $51,030.00 | Mean reversion | WAIT | 0.51 |
+| ETH (PF_ETHUSD) | $1,640.10 | Mean reversion | WAIT | 0.67 |
+| SOL (PF_SOLUSD) | $61.28 | Mean reversion | SHORT | 1.96 |
 
 ## Recent closed trades
 
 | Closed (UTC) | Coin | Side | Strategy | Net P&L | Exit |
 |---|---|---|---|---:|---|
+| 2026-12-31 09:30 UTC | ETH | LONG | Mean reversion | $-92.06 | Stop |
+| 2026-12-31 09:30 UTC | SOL | LONG | Momentum | $-100.57 | Stop |
+| 2026-12-31 07:15 UTC | ETH | LONG | Momentum | $-94.93 | Stop |
 | 2026-12-31 00:45 UTC | ETH | LONG | Momentum | $153.58 | Target |
 | 2026-12-31 00:45 UTC | BTC | LONG | Momentum | $155.20 | Target |
 | 2026-12-30 15:15 UTC | SOL | LONG | Momentum | $-76.35 | Risk limit |
@@ -47,9 +50,6 @@ Closed trades: **23** · Win rate: **34.78%** · Maximum drawdown: **10.78%**
 | 2026-12-29 07:15 UTC | SOL | LONG | Momentum | $-99.90 | Stop |
 | 2026-12-29 02:15 UTC | BTC | LONG | Momentum | $-97.85 | Stop |
 | 2026-12-28 23:45 UTC | BTC | SHORT | Mean reversion | $-108.82 | Stop |
-| 2026-12-28 23:30 UTC | SOL | SHORT | Mean reversion | $-101.62 | Stop |
-| 2026-12-28 20:15 UTC | ETH | SHORT | Mean reversion | $-104.33 | Stop |
-| 2026-12-28 09:00 UTC | ETH | SHORT | Momentum | $-101.90 | Stop |
 
 ## Historical strategy check
 
