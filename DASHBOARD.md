@@ -2,9 +2,9 @@
 
 **SIMULATION ONLY · No real funds · No exchange credentials**
 
-**Status:** Daily risk pause
-**Last checked:** 2026-12-31 19:30 UTC
-**Last processed candle close:** 2026-12-31 19:30 UTC
+**Status:** Active (paper)
+**Last checked:** 2027-01-01 00:53 UTC
+**Last processed candle close:** 2027-01-01 00:45 UTC
 
 | Account | USD |
 |---|---:|
@@ -27,9 +27,9 @@ Closed trades: **30** · Win rate: **26.67%** · Maximum drawdown: **13.92%**
 
 | Market | Price | Regime | Signal | Z-score |
 |---|---:|---|---|---:|
-| BTC (PF_XBTUSD) | $49,165.00 | Momentum | WAIT | -0.56 |
-| ETH (PF_ETHUSD) | $1,580.40 | Momentum | WAIT | -0.75 |
-| SOL (PF_SOLUSD) | $59.26 | Momentum | WAIT | -0.57 |
+| BTC (PF_XBTUSD) | $49,163.00 | Mean reversion | WAIT | -1.27 |
+| ETH (PF_ETHUSD) | $1,595.10 | Mean reversion | WAIT | 0.01 |
+| SOL (PF_SOLUSD) | $59.80 | Mean reversion | WAIT | 0.09 |
 
 ## Recent closed trades
 
