@@ -3,19 +3,19 @@
 **SIMULATION ONLY · No real funds · No exchange credentials**
 
 **Status:** Active (paper)
-**Last checked:** 2027-01-01 00:53 UTC
-**Last processed candle close:** 2027-01-01 00:45 UTC
+**Last checked:** 2027-01-01 07:51 UTC
+**Last processed candle close:** 2027-01-01 07:45 UTC
 
 | Account | USD |
 |---|---:|
 | Starting capital | $10,000.00 |
-| Equity | **$9,088.51** |
-| Net P&L | $-911.49 (-9.11%) |
-| Cash balance | $9,088.51 |
+| Equity | **$9,204.64** |
+| Net P&L | $-795.36 (-7.95%) |
+| Cash balance | $9,204.64 |
 | Reserved margin | $0.00 |
-| Fees / estimated funding | $328.93 / $94.71 |
+| Fees / estimated funding | $341.59 / $101.03 |
 
-Closed trades: **30** · Win rate: **26.67%** · Maximum drawdown: **13.92%**
+Closed trades: **31** · Win rate: **29.03%** · Maximum drawdown: **13.92%**
 
 ## Open positions
 
@@ -27,14 +27,15 @@ Closed trades: **30** · Win rate: **26.67%** · Maximum drawdown: **13.92%**
 
 | Market | Price | Regime | Signal | Z-score |
 |---|---:|---|---|---:|
-| BTC (PF_XBTUSD) | $49,163.00 | Mean reversion | WAIT | -1.27 |
-| ETH (PF_ETHUSD) | $1,595.10 | Mean reversion | WAIT | 0.01 |
-| SOL (PF_SOLUSD) | $59.80 | Mean reversion | WAIT | 0.09 |
+| BTC (PF_XBTUSD) | $49,284.00 | Mean reversion | WAIT | 1.01 |
+| ETH (PF_ETHUSD) | $1,596.20 | Neutral | WAIT | 0.77 |
+| SOL (PF_SOLUSD) | $60.06 | Momentum | WAIT | 0.98 |
 
 ## Recent closed trades
 
 | Closed (UTC) | Coin | Side | Strategy | Net P&L | Exit |
 |---|---|---|---|---:|---|
+| 2027-01-01 06:45 UTC | ETH | LONG | Mean reversion | $116.13 | Target |
 | 2026-12-31 15:45 UTC | ETH | LONG | Mean reversion | $-87.62 | Stop |
 | 2026-12-31 15:00 UTC | SOL | LONG | Momentum | $-91.57 | Stop |
 | 2026-12-31 15:00 UTC | BTC | LONG | Mean reversion | $-96.41 | Stop |
@@ -49,7 +50,6 @@ Closed trades: **30** · Win rate: **26.67%** · Maximum drawdown: **13.92%**
 | 2026-12-30 07:45 UTC | ETH | LONG | Momentum | $-94.46 | Stop |
 | 2026-12-30 05:30 UTC | SOL | SHORT | Mean reversion | $-93.36 | Stop |
 | 2026-12-30 05:30 UTC | BTC | LONG | Mean reversion | $130.98 | Target |
-| 2026-12-30 05:15 UTC | ETH | SHORT | Mean reversion | $-94.83 | Stop |
 
 ## Historical strategy check
 
